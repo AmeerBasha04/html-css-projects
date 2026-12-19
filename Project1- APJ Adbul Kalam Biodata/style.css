@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+    background: #E5E5FD;
+    min-height: 100vh;
+    border: 10px solid #1D1E4C
+}
+
+.content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.top_section{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+}
+
+.image_container{
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.image_container img{
+    width: 300px;
+    height: 320px;
+    border-radius: 50%;
+}
+
+.top_section h1{
+    font-size: 50px;
+    font-weight: bold;
+    color: #1D1E4C;
+    text-transform: uppercase;
+}
+
+.top_section div h4{
+    text-align: end;
+    font-weight: bold;
+    font-size: 25px;
+    
+}
+
+.about{
+    margin: 40px 0;
+}
+
+.about h1{
+    margin-top: 40px;
+    font-size: 50px;
+}
+
+.about p{
+    margin: 20px 0;
+    line-height: 25px;
+    letter-spacing: 1.2px;
+    font-size: 20px;
+}
+.biography{
+    margin: 50px 0;
+}
+.biography h1{
+    margin-bottom: 20px;
+}
+.biography ul{
+    margin-left: 50px;
+}
+
+.biography li{
+    font-size: 20px;
+    line-height: 25px;
+    letter-spacing: 0.5px;
+}
+
+footer{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: end;
+    margin-bottom: 30px;
+}
